@@ -27,6 +27,8 @@ This repository presents the product and its design. The source code is in a pri
 - Covers 19 kinds of furniture and 20 kinds of appliances, with a drawing and the usual sizes of each kind before any product or price.
 - Suggests goods by free space, size, colour, use, family size and budget, and gives the reason for each suggestion.
 - Shows each price with the store's name, the date it was read and a link to the store. Prices are read again at least every 7 days.
+- Saves the flat in an account (e-mail or Google), always with two-step sign-in through an authenticator app.
+- Saves the shopping list as a PDF or Excel file ready to print, by room or by store, in colour or black and white.
 - Works in Egyptian Arabic (right to left) and English, on phones and computers.
 
 ## How It Works
