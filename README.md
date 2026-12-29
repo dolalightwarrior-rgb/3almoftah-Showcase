@@ -2,7 +2,7 @@
 
 A free, non-profit web app that guides people in Egypt through finishing and furnishing a flat, step by step.
 
-This repository presents the product and its design. The source code is in a private repository. The pictures use a made-up flat and sample goods. The app is in development and not online yet; its address will be 3almoftah.com.
+This repository presents the product and its design. The source code is in a private repository. The pictures use a made-up flat and sample goods. The app is online at [3almoftah.com](https://3almoftah.com) since 29/12/2026 and still growing; accounts are built and will open next.
 
 ## Pictures
 
